@@ -1,0 +1,5 @@
+Abigail P. Belarma - Art Director/ Graphics Designer / Animator
+Jaffy Myll T. Fuentes - Level Designer / Audio director 
+Shane Johnson S. Agbon - Controls/Events Programmer
+
+Made Using GameMaker Studio 2

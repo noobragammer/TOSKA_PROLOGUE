@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"ingame_back",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":320,
+  "compression":3,
+  "conversionMode":0,
+  "duration":130.16817,
+  "name":"ingame_back",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"ingame_back.ogg",
+  "type":1,
+  "volume":1.0,
+}
